@@ -1,0 +1,50 @@
+[0]
+0=aE2vSqaCnO6s6WIxpOT4SNMuKHSNZvvH
+1=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.74 Safari/537.36 Edg/79.0.309.43
+2=YYJRf6jxYY3OvGfiaimr
+3=application/json
+4=Content-Type: application/json
+5=I1dvDo=2qSDnDyrUbU7taveygCIXFZXx38=0LS5yLOm4HmbERhznEq=BEXT0DxdobgspBMnvgkNkO3Qj2AiuMDUXPPn3=gGxJkRGoxTEihbTld=jLhDYiLT1lZQq6I0D8dmhPj7
+6=hbzcsh4dsgemrxFsmHLqKc4NvM6ccpPLByhkXS9WNf8yfGpY
+7=SCOZT=f1MmM6OCDCPSkxPSlA
+
+[30]
+31=:first_place:
+32=:second_place:
+33=:medal:
+34=:no_entry_sign:
+pump-single=Single
+pump-double=Double
+pump-halfdouble=Half Double
+pump-single-p=Single Perfomance
+pump-double-p1=Double Perfomance
+pump-double-p2=Coop x2
+pump-double-p3=Coop x3
+pump-double-p4=Coop x4
+pump-double-p5=Coop x5
+G00=SSS
+G10=SS
+G20=S
+G30=A
+G40=B
+G50=C
+G60=D
+G70=F
+G01=SSS Broken
+G11=SS Broken
+G21=S Broken
+G31=A Broken
+G41=B Broken
+G51=C Broken
+G61=D Broken
+G71=F Broken
+#Estos deben ir asi, SI O SI
+50=UltraHardJudgement,ExtraJudgement,VeryHardJudgement,HardJudgement,NormalJudgement,EasyJudgement
+
+EasyJudgement=EJ
+HardJudgement=HJ
+VeryHardJudgement=VJ
+ExtraJudgement=XJ
+UltraHardJudgement=UJ
+NormalJudgement=NJ
+51=NJ

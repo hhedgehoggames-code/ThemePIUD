@@ -1,0 +1,134 @@
+                                       ESP
+LISTA DE LOGROS / TITULOS - XSANITY
+====================================
+
+ACUMULADOS (se desbloquean al cruzar el umbral)
+-----------------------------------------------
+ID 1-10   Songs Played 1 / 3 / 5 / 10 / 15 / 25 / 40 / 60 / 80 / 100   (canciones totales)
+ID 11-20  Calorie total 1k / 5k / 10k / 25k / 50k / 100k / 200k / 350k / 500k / 750k   (kcal/1000)
+ID 49-58  Encore x2 / x5 / x10 / x20 / x30 / x50 / x75 / x100 / x150 / x200   (veces jugada la cancion actual)
+ID 73-91  Veteran 120 ... 300 Plays (de 10 en 10)   (canciones totales)
+
+
+SCORE (pasando la cancion)
+--------------------------
+ID 21  Rising Score      200,000
+ID 22  Solid Groove      400,000
+ID 23  Stage Presence    600,000
+ID 24  Rough Game        750,000
+ID 25  Near Perfect      850,000
+ID 26  Elite Clear       900,000
+ID 27  Master Class      950,000
+ID 28  Marvelous Game    980,000
+ID 29  Ultimate Game     990,000
+ID 30  Perfect Play      995,000
+
+
+GRADOS, COMBO Y NIVEL
+---------------------
+ID 31-37  Grade SSS / SS / S / A / B / C / D Hunter   (obtener ese grado o mejor)
+ID 38-48  Max Combo 25 / 50 / 100 / 200 / 350 / 500 / 750 / 1000 / 1500 / 2000 / 3000
+ID 59     Intermediate Player   Pasar un chart nivel 10+
+ID 60     Advanced Player       Nivel 15+
+ID 61     Expert Player         Nivel 20+
+ID 62     Expert Elite          Nivel 22+
+ID 63     Master                Nivel 24+
+
+
+ESPECIALES
+----------
+ID 64     No Miss Spirit         0 misses y score >= 950,000
+ID 65     Survivor Clear         Pasar con score >= 850,000
+ID 66     First Double Play      Pasar con 2 jugadores
+ID 67     Beginner               10 charts con clear de Lv.10
+ID 68     Intermediate Player    20 charts de Lv.15
+ID 69     Advanced Player        25 charts de Lv.18
+ID 70     Expert Player          40 charts de Lv.20
+ID 71     Master Player          1 chart de Lv.25
+ID 72     Xsanity Crazy Player   1 chart de Lv.30
+ID 92-100 Crazy Play 310 ... 390 (de 10 en 10)   (pasar la cancion con ese total de canciones)
+
+
+POR CHART (101-162)
+-------------------
+Todos requieren pasar la cancion, con ese tipo de chart y ese nivel exacto.
+
+TWIST
+ID   Titulo          Cancion                                Tipo     Lv
+101  Twist Lv. 1     Street show down                       single   15
+102  Twist Lv. 2     Final Audition 3                       single   16
+103  Twist Lv. 3     U Got Me Rocking                       single   17
+104  Twist Lv. 4     Final Audition                         double   18
+105  Twist Lv. 5     Super Fantasy                          single   19
+106  Twist Lv. 6     Witch Doctor #1                        double   20
+107  Twist Lv. 7     Love is a Danger Zone                  double   21
+108  Twist Lv. 8     Love is a Danger Zone pt. 2            single   22
+109  Twist Lv. 9     Love is a Danger Zone (Cranky Mix)     double   23
+110  Twist Lv. 10    Bee                                    double   24
+
+RUN
+ID   Titulo          Cancion                                Tipo     Lv
+111  Run Lv. 1       Final Audition                         double   15
+112  Run Lv. 2       Super Fantasy                          single   16
+113  Run Lv. 3       Pavane                                 single   17
+114  Run Lv. 4       Gothique Resonance                     single   18
+115  Run Lv. 5       Napalm                                 single   19
+116  Run Lv. 6       Bee                                    double   20
+117  Run Lv. 7       Sarabande                              double   21
+118  Run Lv. 8       Just Hold On (To All Fighters)         double   22
+119  Run Lv. 9       Final Audition Ep. 2-X                 single   23
+120  Run Lv. 10      Yog-Sothoth                            double   24
+
+DRILL
+ID   Titulo          Cancion                                Tipo     Lv
+121  Drill Lv. 1     Vook                                   single   15
+122  Drill Lv. 2     Solitary 1.5                           single   16
+123  Drill Lv. 3     Gun Rock                               single   17
+124  Drill Lv. 4     Moonlight                              single   18
+125  Drill Lv. 5     Vacuum                                 single   19
+126  Drill Lv. 6     Overblow                               single   20
+127  Drill Lv. 7     Sorceress Elise                        single   21
+128  Drill Lv. 8     Rock the house                         double   22
+129  Drill Lv. 9     Witch Doctor                           double   23
+130  Drill Lv. 10    WI-EX-DOC-VA                           double   24
+
+GIMMICK
+ID   Titulo          Cancion                                Tipo     Lv
+131  Gimmick Lv. 1   Yeo rae a                              single   13
+132  Gimmick Lv. 2   Bad Apple!! feat. Nomico               single   15
+133  Gimmick Lv. 3   LOVE SCENARIO                          single   17
+134  Gimmick Lv. 4   Come to Me                             single   17
+135  Gimmick Lv. 5   Rock the house - SHORT CUT -           single   18
+136  Gimmick Lv. 6   Miss's Story                           single   19
+137  Gimmick Lv. 7   Nakakapagpabagabag                     single   19
+138  Gimmick Lv. 8   Twist of Fate (feat. Ruriling)         single   19
+139  Gimmick Lv. 9   Everybody Got 2 Know                   single   19
+140  Gimmick Lv. 10  8 6                                    single   20
+
+HALF
+ID   Titulo          Cancion                                Tipo     Lv
+141  Half Lv. 1      Trashy Innocence                       double   16
+142  Half Lv. 2      Butterfly                              double   17
+143  Half Lv. 3      Shub Niggurath                         double   18
+144  Half Lv. 4      Super Fantasy                          double   18
+145  Half Lv. 5      Phantom                                double   19
+146  Half Lv. 6      Utsushiyo No Kaze feat. Kana           double   20
+147  Half Lv. 7      Witch Doctor #1                        double   21
+148  Half Lv. 8      Bad Apple!! feat. Nomico - FULL SONG - double   22
+149  Half Lv. 9      Love is a Danger Zone (try To B.P.M.)  double   23
+150  Half Lv. 10     Imprinting                             double   24
+
+ESPECIFICOS DE CANCION
+ID   Titulo                  Cancion                                   Tipo     Lv
+151  OOOOOOOOOOOAAAAEAAIAU   BRAIN POWER                               single   16
+152  God Mode                God Mode 2.0 feat. Skizzo                 single   21
+153  Doomsday Survivor       Harmagedon                                single   22
+154  Crossing Delta          Crossing Delta                            single   20
+155  Glory of Revenge        GLORIA                                    single   23
+156  Glory of Revenge        GLORIA                                    double   25
+157  Star-Crossed            Repentance                                single   23
+158  Star-Crossed            Repentance                                double   26
+159  Tap Dancer              Papasito (feat. KuTiNA) - FULL SONG -     double   26
+160  Human Metronome         Tales of Pumpnia                          single   20
+161  Human Metronome         Tales of Pumpnia                          double   21
+162  Longs King              Pumptris Quattro                          single   17

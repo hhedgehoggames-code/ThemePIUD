@@ -1,0 +1,124 @@
+LISTA DE TITULOS (XSanity)
+S = single, D = double. El numero junto a S/D es el nivel del chart.
+
+=== ACUMULADOS (salen al cruzar el umbral en la partida) ===
+1-10    Songs Played 1, 3, 5, 10, 15, 25, 40, 60, 80, 100      (canciones totales)
+11-20   Calorie total 1k, 5k, 10k, 25k, 50k, 100k, 200k, 350k, 500k, 750k   (calorias totales)
+49-58   Encore x2, x5, x10, x20, x30, x50, x75, x100, x150, x200   (veces jugada la cancion actual)
+72-91   Veteran 110 Plays ... Veteran 300 Plays (de 10 en 10)   (canciones totales)
+
+=== POR PARTIDA ===
+21-30   Poor Score (500k), sad rhythm (550k), Stage Presence (600k), Rough Game (750k),
+        Nice try (850k), Marvelous Game (900k), Master Class (950k), SuperB Play (980k),
+        Ultimate Game (990k), Perfect Play (995k)               (pasar con ese score o mas)
+31-37   Grade SSS / SS / S / A / B / C / D Hunter               (pasar con ese grade o mejor)
+38-48   Max Combo 25, 50, 100, 200, 350, 500, 750, 1000, 1500, 2000, 3000   (combo maximo pasando)
+59-63   Intermediate Player (Lv.10), Advanced Player (Lv.15), Expert Player (Lv.20),
+        Elite Player (Lv.22), Master (Lv.24)                    (pasar un chart de ese nivel o mas)
+64      No Miss Spirit              0 misses y score >= 990k
+65      Survivor Clear              1 miss y score >= 990k
+66      First Double Play No Miss   0 misses con 2 jugadores
+92-100  Crazy Play 310 ... 390 (de 10 en 10)                    (pasar con esas canciones totales)
+
+=== CLEARS POR NIVEL (cantidad de charts) ===
+67      Beginner                10 charts de Lv.10
+68      Intermediate Player     20 charts de Lv.15
+69      Advanced Player         25 charts de Lv.18
+70      Expert Player           40 charts de Lv.20
+71      Master Player           1 chart de Lv.25
+201     Xsanity Crazy Player    1 chart de Lv.30
+
+=== POR CHART ESPECIFICO (101-150) ===
+Twist (101-110) "Twist Lv. 1" ... "Twist Lv. 10"
+  101 Street show down S15
+  102 Final Audition 3 S16
+  103 U Got Me Rocking S17
+  104 Final Audition D18
+  105 Super Fantasy S19
+  106 Witch Doctor #1 D20
+  107 Love is a Danger Zone D21
+  108 Love is a Danger Zone pt. 2 S22
+  109 Love is a Danger Zone (Cranky Mix) D23
+  110 Bee D24
+
+Run (111-120) "Run Lv. 1" ... "Run Lv. 10"
+  111 Final Audition D15
+  112 Super Fantasy S16
+  113 Pavane S17
+  114 Gothique Resonance S18
+  115 Napalm S19
+  116 Bee D20
+  117 Sarabande D21
+  118 Just Hold On (To All Fighters) D22
+  119 Final Audition Ep. 2-X S23
+  120 Yog-Sothoth D24
+
+Drill (121-130) "Drill Lv. 1" ... "Drill Lv. 10"
+  121 Vook S15
+  122 Solitary 1.5 S16
+  123 Gun Rock S17
+  124 Moonlight S18
+  125 Vacuum S19
+  126 Overblow S20
+  127 Sorceress Elise S21
+  128 Rock the house D22
+  129 Witch Doctor D23
+  130 WI-EX-DOC-VA D24
+
+Gimmick (131-140) "Gimmick Lv. 1" ... "Gimmick Lv. 10"
+  131 Yeo rae a S13
+  132 Bad Apple!! feat. Nomico S15
+  133 LOVE SCENARIO S17
+  134 Come to Me S17
+  135 Rock the house - SHORT CUT - S18
+  136 Miss's Story S19
+  137 Nakakapagpabagabag S19
+  138 Twist of Fate (feat. Ruriling) S19
+  139 Everybody Got 2 Know S19
+  140 8 6 S20
+
+Half (141-150) "Half Lv. 1" ... "Half Lv. 10"
+  141 Trashy Innocence D16
+  142 Butterfly D17
+  143 Shub Niggurath D18
+  144 Super Fantasy D18
+  145 Phantom D19
+  146 Utsushiyo No Kaze feat. Kana D20
+  147 Witch Doctor #1 D21
+  148 Bad Apple!! feat. Nomico - FULL SONG - D22
+  149 Love is a Danger Zone (try To B.P.M.) D23
+  150 Imprinting D24
+
+=== POR CANCION (151-169) ===
+151     OOOOOOOOOOOAAAAEAAIAU   BRAIN POWER                              S22
+152     God Mode                God Mode 2.0 feat. Skizzo                S21
+153     Doomsday Survivor       Harmagedon                               S22
+154     Crossing Delta          Crossing Delta                           S20
+155     Glory of Revenge        GLORIA                                   S23
+156     Glory of Revenge        GLORIA                                   D25
+157     Star-Crossed            Repentance                               S23
+158     Star-Crossed            Repentance                               D26
+159     Tap Dancer              Papasito (feat. KuTiNA) - FULL SONG -    D26
+160     Human Metronome         Tales of Pumpnia                         S20
+161     Human Metronome         Tales of Pumpnia                         D21
+162     Yes I'm the ChipiChapa  Chipi chipi chapa chapa                  S21
+163     Longs King              Pumptris Quattro                         S17
+164     Longs King              Pumptris Quattro                         S18
+165     XX Boss Breaker         Ultimatum                                S25
+166     Phoenix Boss Breaker    1948                                     S26
+167     Stops Master            STAGER                                   S19
+168     Cheater                 Achluoias                                S24
+169     Cheater                 Achluoias                                D26
+
+=== CLEAR DE TODOS LOS CHARTS DE UNA CANCION (240+) ===
+240     NYOTERS Follower        NYOTERS Rhythm Squad Theme Song
+241     Friki Master            Beethoven Virus
+242     Long live the USSR      Turkey March
+
+=== META (requieren otros titulos) ===
+300     [Twist] Expert          requiere 101-110
+301     [Run] Expert            requiere 111-120
+302     [Drill] Expert          requiere 121-130
+303     [Gimmick] Expert        requiere 131-140
+304     [Half] Expert           requiere 141-150
+305     Specialist              requiere 101-150

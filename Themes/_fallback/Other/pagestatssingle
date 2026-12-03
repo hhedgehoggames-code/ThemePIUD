@@ -1,0 +1,19 @@
+{
+    "player_discord_ID":"$01",
+    "score_perfect":$11,
+    "score_great":$12,
+    "score_good":$13,
+    "score_bad":$14,
+    "score_miss":$15,
+    "score_combo":$16,
+    "score_score":$17,
+    "score_grade":"$18",
+    "player_nick":"$02",
+	"step_meter":"$03",
+	"step_type":"$04",
+	"step_desc":"$05",
+	"step_cred":"$06",
+    "player_discriminator":"$07",
+    "song_folder":"$08",
+    "version":"$21"
+}

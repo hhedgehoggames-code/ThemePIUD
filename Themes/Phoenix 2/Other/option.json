@@ -1,0 +1,149 @@
+{
+  "option": [
+    {
+      "title": "judgmentSkin",
+      "valuestype": "string",
+      "defaultvalue": "sanity"
+    },
+    {
+      "title": "judgmentZoom",
+      "valuestype": "int",
+      "defaultvalue": 100
+    },
+    {
+      "title": "lifebarSkin",
+      "valuestype": "string",
+      "defaultvalue": "i_default"
+    },
+    {
+      "title": "gameplay_stats_ui",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "gameplay_score_ui",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "gameplay_score_percentaje_ui",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },    
+    {
+      "title": "gameplay_song_time_ui",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "gameplay_break_icon_ui",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "gameplay_lv_ui",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },    
+    {
+      "title": "gameplay_fastslow",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "gameplay_timingbar",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "gameplay_topTimerBar",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "lifebar_extra_mode",
+      "valuestype": "string",
+      "defaultvalue": "none"
+    },
+    {
+      "title": "channelMusic",
+      "valuestype": "string",
+      "defaultvalue": "default (loop).ogg"
+    },
+    {
+      "title": "channelMusic_type",
+      "valuestype": "string",
+      "defaultvalue": "internal"
+    },
+    {
+      "title": "performance_mode",
+      "valuestype": "bool",
+      "defaultvalue": false
+    },
+    {
+      "title": "performance_mode_type",
+      "valuestype": "int",
+      "defaultvalue": 0
+    },
+    {
+      "title": "timing_adjustment",
+      "valuestype": "string",
+      "defaultvalue": "0"
+    },
+    {
+      "title": "difficultyListMode",
+      "valuestype": "string",
+      "defaultvalue": "list"
+    },
+    {
+      "title": "evaluationSkin",
+      "valuestype": "string",
+      "defaultvalue": "i_xsanity"
+    },
+    {
+      "title": "companion",
+      "valuestype": "string",
+      "defaultvalue": "none"
+    },
+    {
+      "title": "frameSkin",
+      "valuestype": "string",
+      "defaultvalue": "i_simple"
+    },
+    {
+      "title": "commandWindowMod",
+      "valuestype": "string",
+      "defaultvalue": "default"
+    },
+    {
+      "title": "infoSchemeSkin",
+      "valuestype": "string",
+      "defaultvalue": "default"
+    },
+    {
+      "title": "profileSkin",
+      "valuestype": "string",
+      "defaultvalue": "default"
+    },
+    {
+      "title": "theme_show_song_graph",
+      "valuestype": "bool",
+      "defaultvalue": true
+    },
+    {
+      "title": "profileTitleMod",
+      "valuestype": "string",
+      "defaultvalue": "none"
+    },
+    {
+      "title": "profileTitleModId",
+      "valuestype": "int",
+      "defaultvalue": 0
+    },
+    {
+      "title": "wallpaper",
+      "valuestype": "string",
+      "defaultvalue": "none"
+    }
+  ]
+}
